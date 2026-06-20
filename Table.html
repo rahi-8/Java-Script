@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .data{
+            margin-bottom: 10px;
+        }
+        .data input,button{
+            padding: 10px;
+            width: 90px;
+        }
+        th,td{
+            border: 1px solid black;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="data">
+            <input type="text" id="Course">
+            <input type="text" id="Day">
+            <input type="text" id="Date">
+            <input type="text" id="Time">
+            <input type="number" id="Room">
+            <button onclick="get()" >add</button>
+        </div>
+        <table>
+            <tr>      
+            <th>Course </th>
+            <th>Day </th>
+            <th> Date</th>
+            <th>Time </th>
+            <th>Room Number </th>
+        </tr>
+        <tr>
+            <td>Introduction to Database System </td>
+            <td>Monday </td>
+            <td>15-09-2025 </td>
+            <td>10.00 AM - 11.30 AM </td>
+            <td>501 </td>
+        </tr>
+        <tr>
+            <td>Operating System </td>
+            <td>Wednessday </td>
+            <td>17-09-2025 </td>
+            <td>10.00 AM - 11.30 AM </td>
+            <td>501 </td>
+        </tr>
+        <tr>
+            <td>Theory of computation </td>
+            <td>Sunday </td>
+            <td>21-09-2025 </td>
+            <td>2.00 AM - 3.30 AM </td>
+            <td>413 </td>
+        </tr>
+        <tr>
+            <td>Numerical Analysis </td>
+            <td>Tuesday </td>
+            <td>23-09-2025 </td>
+            <td>2.00 AM - 3.30 AM </td>
+            <td>501 </td>
+        </tr>
+        <tr>
+            <td>Complex variable, Laplace Transform and Fourier Series </td>
+            <td>Thursday </td>
+            <td>25-09-2025 </td>
+            <td>10.00 AM - 11.30 AM </td>
+            <td>501 </td>
+        </tr>
+        </table>
+    </div>
+
+    <script>
+        let btn = document.querySelector("button");
+        let table = document.querySelector("table");
+
+        let courseinput = document.querySelector("#Course");
+        let dayinput = document.querySelector("#Day");
+        let dateinput = document.querySelector("#Date");
+        let timeinput = document.querySelector("#Time");
+        let roominput = document.querySelector("#Room");
+
+        function get(){
+            let Course = courseinput.value;
+            let Day = dayinput.value;
+            let Date = dateinput.value;
+            let Time = timeinput.value;
+            let Room = roominput.value;
+
+            let template =`
+            <tr>
+                <td>${Course}</td>
+                <td>${Day}</td>
+                <td>${Date}</td>
+                <td>${Time}</td>
+                <td>${Room}</td>
+            </tr>`;
+
+            table.innerHTML += template;
+        }
+
+        
+    </script>
+</body>
+</html>

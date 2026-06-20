@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cel_to_far</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="flex justify-center bg-gray-600 mt-5 ">
+    <div class="h-90 w-120 bg-white flex flex-col items-center ">
+        <h1 class="text-3xl ml-5 mt-5 font-bold">Real-Time Character Counter:</h1>
+        <div>
+            <label class="text-xl font-bold"> Character:- </label>
+            <input type="text" class="char border border-black ml-4 p-1 rounded w-80 my-10" oninput="countChar()">
+        </div>  
+        
+        <div class="flex items-center">
+            <output id="result" class="block ml-4 mt-25 border border-black p-4 mb-5 rounded w-60 "></output>
+        </div>   
+    </div>
+
+    <script>
+        const maxLimit = 100;
+
+        function countChar() {
+        let input = document.querySelector(".char");
+        let result = document.getElementById("result");
+
+        if (input.value.length > maxLimit)
+            input.value = input.value.slice(0, maxLimit);
+
+        let remain = maxLimit - input.value.length;
+        result.innerHTML = "Remaining: " + remain;
+        result.style.color = remain < 10 ? "red" : "black";
+        }
+    </script>
+</body>
+</html>

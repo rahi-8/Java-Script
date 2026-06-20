@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Set Cookie</title>
+</head>
+<body>
+
+    <input type="text" id="name" placeholder="Enter name">
+    <button id="setCookie">Set Cookie</button>
+    <p id="output"></p>
+
+    <p id="output1"></p>
+
+    <script>
+    document.getElementById("setCookie").addEventListener("click", () => {
+        const value = document.getElementById("name").value;
+
+        document.cookie = `username=${encodeURIComponent(value)}; path=/`;
+        document.getElementById("output").innerText = "Cookie saved...";
+
+        document.getElementById("output1").innerText = document.cookie;
+    });
+    </script>
+
+</body>
+</html>

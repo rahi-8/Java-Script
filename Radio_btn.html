@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Radio Button Value</title>
+</head>
+<body>
+  <h2>Select Gender</h2>
+  <input type="radio" name="gender" value="Male"> Male <br>
+  <input type="radio" name="gender" value="Female"> Female <br><br>
+
+  <button id="btn">Check Value</button>
+
+  <p id="output"></p>
+
+  <script>
+    document.getElementById("btn").addEventListener("click", () => {
+      const a1 = document.querySelector('input[name="gender"]:checked');
+
+      if (a1) {
+        document.getElementById("output").innerText = a1.value;
+      } else {
+        document.getElementById("output").innerText = "Select One";
+      }
+    });
+  </script>
+
+</body>
+</html>

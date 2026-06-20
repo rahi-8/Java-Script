@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="spit()">Split a string</button>
+    <p id="output"></p>
+    <p id="output1"></p>
+    <p id="output2"></p>
+    <p id="output3"></p>
+    <p id="output4"></p>
+
+    <script>
+        function spit(){
+            const string = 'The quick brown fox, jumped over the lazy dog';
+            const v= string.split(' ', 3);
+            document.getElementById("output").innerText =v;
+
+            const v1 = string.split('');
+            const v2 = string.split(',');
+            const v3 = string.split(' ');
+            const v4 = string.split(/\s+/);
+
+            document.getElementById("output1").innerText =v1;
+            document.getElementById("output2").innerText =v2;
+            document.getElementById("output3").innerText =v3;
+            document.getElementById("output4").innerText =v4;
+        }
+        
+    </script>
+</body>
+</html>
+
+
+
+

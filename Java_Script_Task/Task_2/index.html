@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Table</title>
+    <style>
+        .container{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .data{
+            margin-bottom: 10px;
+        }
+        .data input,button{
+            padding: 10px;
+            width: 90px;
+        }
+        th,td{
+            border: 1px solid black;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <table>
+            <tr>      
+                <th>Course </th>
+                <th>Day </th>
+                <th> Date</th>
+                <th>Time </th>
+                <th>Room Number </th>
+            </tr>
+        
+        </table>
+    </div>
+
+    <script>
+        let routine =[
+            {
+                Course: 'Introduction to Database System' ,
+                Day: 'Monday',
+                Date: '15-09-2025',
+                Time: '10.00 AM - 11.30 AM',
+                Room: '501' 
+            },
+            {
+                Course:'Operating System',
+                Day:'Wednessday',
+                Date:  '17-09-2025',
+                Time: '10.00 AM - 11.30 AM' ,
+                Room:  '501'
+            },
+            {
+                Course: 'Theory of computation' ,
+                Day:  'Sunday',
+                Date: '21-09-2025' ,
+                Time: '2.00 AM - 3.30 AM' ,
+                Room: '413' 
+            },
+            {
+                Course: 'Numerical Analysis' ,
+                Day: 'Tuesday' ,
+                Date: '23-09-2025' ,
+                Time: '2.00 AM - 3.30 AM' ,
+                Room: '501' 
+            },
+            {
+                Course: 'Complex variable, Laplace Transform and Fourier Series' ,
+                Day: 'Thursday' ,
+                Date:'25-09-2025'  ,
+                Time: '10.00 AM - 11.30 AM' ,
+                Room:  '501'
+            }
+        ];
+
+       const table = document.querySelector("table");
+
+        routine.forEach(exam => {
+            table.innerHTML += `
+                <tr>
+                    <td>${exam.Course}</td>
+                    <td>${exam.Day}</td>
+                    <td>${exam.Date}</td>
+                    <td>${exam.Time}</td>
+                    <td>${exam.Room}</td>
+                </tr>`;
+        });
+
+    </script>
+</body>
+</html>

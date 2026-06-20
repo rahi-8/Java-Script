@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hide a button</title>
+</head>
+<body>
+
+    <button class="change">Hide Button</button><br><br>    
+ 
+    <button id="change_2">Hide Button 2</button>    
+    
+
+    
+    <script>
+        /*   Hide with Space  → visibility: hidden  */
+        document.querySelector('.change').addEventListener('click', () => {
+            document.body.style.visibility = 'hidden';
+        });
+
+
+
+        /*  hide for all time → display: none */
+        document.querySelector('#change_2').addEventListener('click', () => {
+            document.body.style.display = 'none';
+        });
+    </script>
+
+</body>
+</html>
+
+

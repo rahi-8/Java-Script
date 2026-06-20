@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <input id="myInput" type="text">
+    <button onclick="copy()">Copy And Paste</button>
+    <p id="output"></p>
+
+    <script>
+        function copy() {
+            const input = document.querySelector('#myInput');
+            input.select(); 
+            document.execCommand('copy');
+
+            document.getElementById("output").textContent = input.value;
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hide Element</title>
+</head>
+<body>
+    
+
+
+    <h1 id="myElement">I am the boss</h1>
+    <button onclick="hide()">Hide</button>
+    <button onclick="check()">Check</button>
+    <p id="output"></p>
+
+    <script>
+        function hide() {
+        document.getElementById("myElement").style.visibility = "hidden";
+        }
+
+        function check() {
+        document.getElementById("output").textContent =
+            window.getComputedStyle(
+            document.getElementById("myElement")
+            ).visibility === "hidden";
+        }
+    </script>
+
+
+</body>
+</html>
+ 
+<!-- 
+<h1 id="text">I am the boss</h1> 
+    <button onclick="change()">Hide Button</button>
+
+    <script>
+        const myElement = document.getElementById("text");
+
+        function change(){
+            if (getComputedStyle(myElement).visibility === "hidden") {
+                myElement.style.visibility = "visible";
+            } 
+            else {
+                myElement.style.visibility = "hidden";
+            }
+        }; -->

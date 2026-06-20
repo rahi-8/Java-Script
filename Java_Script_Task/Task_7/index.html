@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>FAQ Section:</h2>
+
+    <div class="accordion_in">
+      <button class="accordion">
+        What is your Name ?
+        <i class="fas fa-angle-down"></i>
+      </button>
+      <div class="panel">
+        <p>My name is bloodbank.</p>
+      </div>
+    </div>
+
+    <div class="accordion_in">
+      <button class="accordion">
+        What services do you provide?
+        <i class="fas fa-angle-down"></i>
+      </button>
+      <div class="panel">
+        <p>We provide blood donation services, blood testing, storage, and supply to hospitals and patients. Our staff ensures that the blood is safe and properly matched to recipients. We also organize awareness programs to encourage voluntary blood donation.</p>
+      </div>
+    </div>
+
+    <div class="accordion_in">
+      <button class="accordion">
+        How often can someone donate blood?
+        <i class="fas fa-angle-down"></i>
+      </button>
+      <div class="panel">
+        <p>A healthy person can donate whole blood every 3 months. Platelet donation or plasma donation can be done more frequently, depending on medical guidelines. We ensure donors are safe and healthy before each donation.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+const acc = document.querySelectorAll(".accordion");
+
+acc.forEach(btn => {
+  btn.addEventListener("click", () => {
+
+    const panel = btn.nextElementSibling;
+
+    if (panel.style.display === "block") {
+      btn.classList.remove("active");
+      panel.style.display = "none";
+    } else {
+      acc.forEach(item => {
+        item.classList.remove("active");
+        item.nextElementSibling.style.display = "none";
+      });
+
+      btn.classList.add("active");
+      panel.style.display = "block";
+    }
+  });
+});
+</script>
+
+
+</body>
+</html>

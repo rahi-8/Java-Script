@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Background Change</title>
+</head>
+<body>
+
+    <button class="change">Bg_Blue</button>
+    <button id="change2">Bg_Red</button>
+
+    <script>
+        document.querySelector('.change').addEventListener('click', () => {
+            document.body.style.backgroundColor = 'blue';
+        });
+
+        document.querySelector('#change2').addEventListener('click', () => {
+            document.body.style.backgroundColor = 'red';
+        });
+    </script>
+
+</body>
+</html>

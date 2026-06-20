@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hover </title>
+</head>
+<body>
+    <button id="hov">Hover me</button>
+    <!-- <p id="hov">Hello world</p> -->
+
+    <script>
+        const myElement = document.getElementById("hov");
+
+        myElement.addEventListener("mouseenter", () => {
+            console.log("Mouse entered");
+        });
+
+        myElement.addEventListener('mouseleave', (e) => { 
+            console.log('Mouse leave');  
+        }); 
+    </script>
+
+</body>
+</html>

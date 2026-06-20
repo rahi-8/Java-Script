@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Make Fullscreen </title>
+</head>
+<body>
+
+    <button id = "open">Go Fullscreen</button>
+    <button id="close">Exit Fullscreen</button>
+
+    <script>
+        document.getElementById('open').addEventListener('click', () => {
+            document.documentElement.requestFullscreen();
+        });
+
+        document.getElementById('close').addEventListener('click', () => {
+            document.exitFullscreen();
+         }); 
+    </script>
+
+</body>
+</html>
+

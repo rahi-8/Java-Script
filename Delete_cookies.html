@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cookie Test</title>
+</head>
+<body>
+
+  <button onclick="setCookie()">Set Cookie</button>
+  <button onclick="deleteCookie()">Delete Cookie</button>
+
+  <p id="output"></p>
+
+  <script>
+    function setCookie() {
+      document.cookie = "myCookie=hello; path=/";
+      document.getElementById("output").innerText ="Cookie Set: " + document.cookie;
+    }
+
+    function deleteCookie() {
+      document.cookie ="myCookie=; expires=Thu, 01 Jan 1970 00:00:01 GMT; path=/";
+
+      document.getElementById("output").innerText ="No cookies found";
+    }
+  </script>
+
+</body>
+</html>

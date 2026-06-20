@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Screen/Browser size with js</title>
+</head>
+<body>
+    <button onclick="size()">See Size</button>
+    <div id="outerWidth" ></div>
+    <div id="outerHeight"></div>
+    <div id="innerWidth"></div>
+    <div id="innerHeight"></div>
+    <div id="screen"></div>
+
+    <script>
+        function size(){
+            document.querySelector('#outerWidth').innerText= " outer-Width: " + (window.outerWidth);
+            document.querySelector('#outerHeight').innerText=" outer-Height: " + (window.outerHeight);
+            document.querySelector('#innerWidth').innerText=" inner-Width: " + (window.innerWidth);
+            document.querySelector('#innerHeight').innerText=" inner-Height: " + (window.innerHeight);
+            document.querySelector('#screen').innerText=" screen size: " + screen.width + " * " + screen.height;
+        }
+    </script>
+
+</body>
+</html>

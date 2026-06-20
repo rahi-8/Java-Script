@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dynamic Clock</title>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="flex justify-center bg-gray-600 mt-5">
+    <div class="h-90 w-120 bg-white flex flex-col items-center justify-center gap-6 rounded">
+        <p id="date" class="text-xl font-semibold"></p>
+
+        <div class="flex gap-1">
+            <span id="hh" class="px-4 py-2 border rounded text-xl font-bold"></span>
+            <span class="text-3xl font-bold">:</span>
+            <span id="mm" class="px-4 py-2 border rounded text-xl font-bold">:</span>
+            <span class="text-3xl font-bold">:</span>
+            <span id="ss" class="px-4 py-2 border rounded text-xl font-bold">:</span>
+            <span id="ampm" class="text-xl font-bold ml-2 mt-2"></span>
+
+        </div>
+    </div>
+
+    <script>
+        setInterval(Time, 1000);
+
+        function Time() {
+            const now = new Date();
+
+            let hh = String((now.getHours() % 12) || 12).padStart(2, '0');
+            let mm =String(now.getMinutes()).padStart(2, '0');
+            let ss = String(now.getSeconds()).padStart(2, '0');
+
+            let dd = String(now.getDate()).padStart(2, '0');
+            let mon = String(now.getMonth() + 1).padStart(2, '0');
+            let yyyy = now.getFullYear();
+
+            am_pm = now.getHours() >= 12 ? "PM" : "AM"
+
+            document.getElementById("date").innerText =(`${dd}/ ${mon} / ${yyyy}`);
+
+            document.getElementById("hh").innerText = hh;
+            document.getElementById("mm").innerText  = mm;
+            document.getElementById("ss").innerText = ss;
+            document.getElementById("ampm").innerText = am_pm;
+        }
+
+        Time();   // instant run / page load ar jonno...
+    </script>
+
+</body>
+</html>
+

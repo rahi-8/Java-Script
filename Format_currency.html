@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Formatter</title>
+</head>
+<body>
+    <input type="number" id="amount" placeholder="Enter amount"><br><br>
+    <button id="btn">Currency</button>
+    <p id="myKey"></p>
+
+    <script>
+        const output = document.getElementById("myKey");
+        const numberFormatter = new Intl.NumberFormat('en-US', {
+            style: 'currency',
+            currency: 'USD',
+        });
+
+        document.getElementById('btn').addEventListener('click', () => {
+            const value = document.getElementById('amount').value;
+            output.innerText = numberFormatter.format(value);
+        });
+
+    </script>
+</body>
+</html>

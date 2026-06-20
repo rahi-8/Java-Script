@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IP Address</title>
+</head>
+<body>
+
+  <button class="ip">Click for IP Address</button>
+  <p class="U_ip"></p>
+
+  <script>
+    document.querySelector('.ip').addEventListener('click', () => {
+        fetch('https://api.ipify.org/?format=json')
+        .then(response => response.json())
+        .then(data => {
+            document.querySelector('.U_ip').innerText = data.ip;
+        });
+    });
+  </script>
+
+</body>
+</html>

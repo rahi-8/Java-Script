@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <button onclick="getLocation()">Get Location</button>
+    <p id="output"></p>
+
+    <script>
+        function getLocation() {
+        navigator.geolocation.getCurrentPosition(
+            pos => {
+            output.innerText =
+                "Lat: " + pos.coords.latitude +
+                "\nLon: " + pos.coords.longitude;
+            },
+            err => {
+            document.getElementById("output4").innerText = "Permission denied or error";
+            }
+        );
+        }
+    </script>
+
+</body>
+</html>

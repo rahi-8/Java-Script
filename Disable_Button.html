@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Disable Button</title>
+</head>
+<body>
+
+    <button class="dis">Disable Button</button>
+
+    <button class="dis_2">Disable Button</button>
+
+    <script>
+        document.querySelector('.dis').addEventListener('click', () => {
+            document.querySelector('.dis').setAttribute('disabled', 'disabled');
+        });
+
+
+        document.querySelector('.dis_2').addEventListener('click', () => {
+            document.querySelector('.dis_2').disabled = true;
+        });
+
+        
+    </script>
+
+</body>
+</html>

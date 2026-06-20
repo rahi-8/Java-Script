@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get current Date</title>
+</head>
+<body>
+
+    <button onclick="Dt()">See Date</button>
+    <p id="output"></p>
+
+    <script>
+    function Dt() {
+    /*    const output = document.getElementById('output');
+        const today = new Date();
+        const yyyy = today.getFullYear();
+        const mm = today.getMonth() + 1;
+        const dd = today.getDate();
+        //output.innerText =(`${dd}-${mm}-${yyyy}`);
+        output.innerText =(`${dd}\\ ${mm} \\ ${yyyy}`);          //alternative hisabe ata use 
+*/
+
+        const today = new Date();
+        const yyyy = today.getFullYear();
+        const mm = String(today.getMonth() + 1).padStart(2, '0');
+        const dd = String(today.getDate()).padStart(2, '0');
+        output.innerText =(`${dd}-${mm}-${yyyy}`);
+        
+    }
+    </script>
+
+</body>
+</html>

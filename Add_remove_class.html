@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .newCSSClass{
+            color: red;
+            font-size: 30px;
+        }
+        .newCSSClass2{
+            color: blue;
+            font-size: 30px;
+        }
+    </style>
+</head>
+<body>
+    <button class="add">Add class</button>
+    <p id="myElement">Add css class</p>
+
+    <button class="Remove">Remove class</button>
+    <p id="myElement2" class="newCSSClass2">Remove css class</p>
+
+    <button class="toggle">Toggle class</button>
+    <p id="myElement3" >Remove css class</p>
+    
+
+
+
+  <script>
+    document.querySelector('.add').addEventListener('click', () => {
+        document.querySelector('#myElement').classList.add('newCSSClass');
+    });
+
+
+    document.querySelector('.Remove').addEventListener('click', () => {
+        document.querySelector('#myElement2').classList.remove('newCSSClass2');
+    });
+
+    document.querySelector('.toggle').addEventListener('click', () => {
+        document.querySelector('#myElement3').classList.toggle('newCSSClass');
+    });
+  </script>
+
+    
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Browser Detect</title>
+</head>
+<body>
+
+  <button onclick="detectBrowser()">Detect Browser</button>
+  <p id="output"></p>
+
+  <script>
+    function detectBrowser() {
+      const ua = navigator.userAgent;
+      let browser = "Unknown Browser";
+
+      if (ua.includes("Firefox")) {
+        browser = "Mozilla Firefox";
+      } else if (ua.includes("Edg")) {
+        browser = "Microsoft Edge";
+      } else if (ua.includes("Chrome")) {
+        browser = "Google Chrome";
+      } 
+
+      document.getElementById("output").innerText =
+        "Your Browser: " + browser;
+    }
+  </script>
+
+</body>
+</html>

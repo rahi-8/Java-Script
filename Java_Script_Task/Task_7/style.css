@@ -1,0 +1,44 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#ffffff;
+  }
+  .container{
+    max-width:80%;
+    margin:40px auto;
+  }
+  .accordion_in{
+    background:#cef3ff;
+    margin-bottom:12px;
+    border-radius:6px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  }
+  .accordion{
+    width:100%;
+    padding:16px;
+    background:#dfa2a2;
+    border:none;
+    outline:none;
+    font-size:16px;
+    cursor:pointer;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    transition:0.3s;
+  }
+  .accordion:hover{
+    background:#ed3a3a;
+  }
+  .accordion i{
+    transition: transform 0.3s;
+  }
+  .accordion.active i{
+    transform: rotate(180deg);
+  }
+  .panel{
+    display: none;
+    padding:0 16px;
+  }
+  .panel p{
+    padding:12px 0;
+  }

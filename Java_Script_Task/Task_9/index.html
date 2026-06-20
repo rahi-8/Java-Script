@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Filter List</title>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body class="flex justify-center bg-gray-600 mt-5">
+
+    <div class="h-90 w-100 bg-white flex flex-col items-center">
+        <input type="text" id="search"class="border border-black p-1 rounded w-80 my-10"oninput="filter()"placeholder="Search item">
+
+        <ul id="list" class="pl-20 list-disc self-start">
+            <li>Eggs</li>
+            <li>Bacon</li>
+            <li>Sausages</li>
+            <li>Pen</li>
+            <li>Book</li>
+            <li>Laptop</li>
+        </ul>
+    </div>
+
+    <script>
+        function filter() {
+            const value = search.value;
+            const regex = new RegExp(value, 'i'); 
+            Array.from(list.children).forEach(li => {
+                const matchFound = regex.test(li.innerText);
+
+                if (!matchFound) {
+                    li.classList.add('hidden');
+                } else {
+                    li.classList.remove('hidden');
+                }
+            });
+        }
+    </script>
+
+</body>
+</html>
+
+
+

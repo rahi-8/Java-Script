@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <button id="add">Button-1 </button>
+    <div id="myElement">
+        <p style="color: rgb(249, 11, 39); font-size:30px;">Manythings</p>
+    </div><br><br><br>
+
+
+    <button id="add2" >Button-2 </button>
+    <div id="myElement2">
+        <p style="color: blue; font-size:30px;" >Somethings</p>
+    </div>
+
+<script>
+document.getElementById('add').addEventListener('click', () => {
+    document.querySelector('#myElement')
+    .insertAdjacentHTML('afterbegin', '<h1>New HTMLContent</h1>');   
+    /*afterbegin--- ai jaygay beforebegin/beforeend/afterend agula dewa jabe */
+});
+
+document.getElementById('add2').addEventListener('click', () => {
+    document.querySelector('#myElement2')
+    .insertAdjacentHTML('beforeend', '<h1>New HTMLContent</h1>');
+});
+</script>
+
+</body>
+</html>

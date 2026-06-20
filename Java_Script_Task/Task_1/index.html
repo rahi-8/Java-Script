@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(64, 198, 155);
+        }
+        .des{
+            color: rgb(198, 9, 9);
+            text-align:center;
+            font-size: 80px;
+        }
+        input{
+            margin-left: 20px;
+            width: 90%;
+            border-radius: 5px;
+            height: 35px;
+        }
+        label{
+            margin-left: 20px;
+            font-size: 20px;  
+        }
+        .btn{
+            display: block;
+            margin: 20px auto;
+            padding: 2px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="des">Form</h1>
+    <form id="myForm">
+        <label>Full Name: </label> <br>
+        <input name="name" type="text" placeholder="Enter Your Name"><br><br>
+
+        <label>Email: </label> <br>
+        <input name="email" type="text" placeholder="Enter Your Email"><br><br>
+
+        <label>Messages: </label> <br>
+        <textarea name="message" rows="4" cols="115" style="margin-left: 20px;"> </textarea><br><br>
+
+        <button type="submit" class="btn">Submit</button>
+    </form>
+
+    <script>
+        const form = document.getElementById("myForm");
+
+        form.addEventListener("submit", function (event){
+            event.preventDefault();                         
+
+            const formData = new FormData(form);
+
+            console.log("Name: ", formData.get("name"));
+            console.log("Email: ", formData.get("email"));
+            console.log("Message: ", formData.get("message"));
+        });
+    </script>
+</body>
+</html>

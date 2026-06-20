@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Filter List</title>
+
+    <style>
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <input id="filter" type="text" placeholder="Search item">
+
+    <ul id="list">
+        <li>Eggs</li>
+        <li>Bacon</li>
+        <li>Sausages</li>
+        <li>Pen</li>
+        <li>Book</li>
+        <li>Laptop</li>
+    </ul>
+
+    <script>
+        const filter = document.querySelector('#filter');
+        const list = document.querySelector('#list');
+
+        filter.addEventListener('keyup', () => {
+            const regex = new RegExp(filter.value, 'gi');
+
+            Array.from(list.children).forEach(li => {
+                const matchFound = regex.test(li.innerText);
+
+                if (!matchFound) {
+                    li.classList.add('hidden');
+                } else {
+                    li.classList.remove('hidden');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>

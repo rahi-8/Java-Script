@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toast Notification</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="bg-[linear-gradient(#005AA7,#FFFDE4)] h-200 ">
+        
+        <!-- ai input ta next div ar baire dite hobe...bitore dile toast ta close hoy na   -->
+        <input type="checkbox" id="close" class="hidden peer">   <!-- ai peer ta dewa hoise...next class ar peer ar sate check kore (Toast) hide korar jonno.. -->
+
+        <div class="peer-checked:hidden bg-[#0919f5] text-white text-lg sm:text-2xl font-medium sm:font-bold w-65 sm:w-100 fixed top-5 right-2 sm:top-10 sm:right-10 rounded-sm shadow-lg shadow-gray-800 p-1 sm:p-2 flex justify-between">
+            <span>It is Toast Notification</span>
+            
+            <label for="close" class="text-white  cursor-pointer">   <!-- for(close)..aita [id="close"] ar hoye kaj kore  -->
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="3.5" stroke="currentColor" class="size-8 hover:text-red-500 ">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+                </svg>
+            </label>
+        </div>
+    </div>
+
+
+    <script>
+    setTimeout(() => {
+        document.getElementById("close").checked = true;
+    }, 5000);
+    </script>
+</body>
+</html>

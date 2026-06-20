@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button class="open">Click For Open</button>
+    <button class="close">Click For Close</button>
+    
+  <script>
+    document.querySelector('.open').addEventListener('click', () => {
+        p=window.open("https://java.com");
+
+    });
+    document.querySelector('.close').addEventListener('click', () => {
+        p.close();
+    });
+  </script>
+</body>
+</html>

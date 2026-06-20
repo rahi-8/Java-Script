@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .mystyle{
+            color: rgb(35, 230, 14);
+            font-size: 30px;
+        }
+    </style>
+</head>
+<body>
+    <button class="add"> Add Style</button>
+    <p id="myElement">Colors</p>
+
+    <button class="add2"> Add Style 2</button>
+    <p id="myElement2">Colors</p>
+
+    <button class="add3"> Add Style 3</button>
+    <p class="mystyle2">Colors</p>
+
+    <script>
+    document.querySelector('.add').addEventListener('click', () => {
+        document.querySelector('#myElement').style.color = 'red';     /* Inline   */
+    });
+
+    document.querySelector('.add2').addEventListener('click', () => {
+        document.querySelector('#myElement2').classList.add('mystyle');    /* Internal   */
+    });
+
+    document.querySelector('.add3').addEventListener('click', () => {
+        const style = document.createElement('style');
+        style.innerText = `.mystyle2 { color:blue;  font-size:30px; }`  /* line ar modde style make kora hoise   */
+        document.head.appendChild(style);
+    });
+    </script>
+</body>
+</html>
+
+
+

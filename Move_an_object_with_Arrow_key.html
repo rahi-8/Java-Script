@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Move with Arrow Keys</title>
+</head>
+<body>
+
+    <div id="block"></div>
+
+    <script>
+        const block = document.getElementById("block");
+
+        block.style.position = "absolute";
+        block.style.top = "5px";
+        block.style.left = "5px";
+        block.style.width = "50px";
+        block.style.height = "80px";
+        block.style.backgroundColor = "blue";
+
+        const modifier = 15;      // movement speed
+        window.addEventListener('keydown', (event) => {
+        const { style } = block;
+        switch(event.key) {
+        case 'ArrowUp':
+        style.top = `${parseInt(style.top) - modifier}px`; break;
+        case 'ArrowDown':
+        style.top = `${parseInt(style.top) + modifier}px`; break;
+        case 'ArrowLeft':
+
+        style.left = `${parseInt(style.left) - modifier}px`;
+        break;
+        case 'ArrowRight':
+        style.left = `${parseInt(style.left) + modifier}px`;
+        break;
+        }
+        });
+    </script>
+
+</body>
+</html>
+
+
+

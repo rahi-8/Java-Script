@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Key Presses</title>
+</head>
+<body>
+    <input id="myInput" type="text" placeholder="Type anything">
+    <kbd id="myKey"></kbd>
+    <script>
+        const input = document.getElementById("myInput");
+        const output=document.getElementById("myKey");
+        window.addEventListener('keydown', (event) => { 
+            console.log(event.key);  
+            output.innerText=(event.key);
+        }); 
+    </script>
+
+</body>
+</html>
+

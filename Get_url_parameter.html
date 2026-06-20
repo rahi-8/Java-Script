@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URL Params with Input</title>
+</head>
+<body>
+
+    <input type="text" id="search">
+    <button onclick="Para()">Go</button>
+    <p id="myKey"></p>
+
+    <script>
+        const output = document.getElementById("myKey");
+
+        function Para() {
+            const val = document.getElementById("search").value;
+            if (!val) return output.innerText = "Please enter a value for URL parameter";
+            
+            const url = new URL(window.location);
+            url.searchParams.set('search', val);
+            window.history.pushState({}, '', url);
+
+            output.innerText = new URLSearchParams(window.location.search).get('search');
+        }
+    </script>
+
+</body>
+</html>

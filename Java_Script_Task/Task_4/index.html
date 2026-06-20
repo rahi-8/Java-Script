@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>badge's position</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body class="bg-red-300 h-150 flex justify-center items-center">
+    <div class="relative">
+        <i class="material-icons" style="font-size:100px">local_post_office</i> 
+        <span id="badge" class="absolute top-1 right-1  bg-red-600 rounded-full text-white text-xl" >0</span><br>
+
+
+        <button id="btn" class="text-white bg-black ml-4 px-4 py-1 rounded-sm hover:bg-white hover:text-blue-900 hover:transition-colors inset-ring-2   " >Click</button>
+    </div>
+    
+
+    <script>
+        const badge = document.getElementById("badge");
+        const btn = document.getElementById("btn");
+
+        let count = parseInt(localStorage.getItem("badgeCount"));
+        if (!count) count = parseInt(badge.innerText); 
+
+        badge.innerText = count;
+
+        btn.addEventListener("click", () => {
+            count++;
+            badge.innerText = count;
+            localStorage.setItem("badgeCount", count);
+        });
+    </script>
+
+
+</body>
+</html>

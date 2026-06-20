@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Email Validation</title>
+</head>
+<body>
+
+    <input type="text" id="email" placeholder="Enter email">
+    <button onclick="checkEmail()">Check</button>
+    <p id="result"></p>
+
+    <script>
+    function checkEmail() {
+        const email = document.getElementById("email").value;
+        const result = document.getElementById("result");
+
+       const complexEmailRegex =/^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
+        if (complexEmailRegex.test(email)) {
+            result.innerText = "Valid Email";
+        } else {
+            result.innerText = "Invalid Email";
+        }
+    }
+    </script>
+
+</body>
+</html>

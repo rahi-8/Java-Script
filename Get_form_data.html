@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Data</title>
+</head>
+<body>
+    <form id="myForm">
+        <input id="myInput" type="text" placeholder="Enter text">
+        <input id="myNumber" type="number" placeholder="Enter number">
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="myKey"></p>
+
+    <script>
+        const form = document.getElementById("myForm");
+        const output = document.getElementById("myKey");
+
+        form.addEventListener("submit", function (e) {
+            e.preventDefault();                         // page reload off ar jonno aita use koreci
+
+            const textValue = document.getElementById("myInput").value;
+            const numberValue = document.getElementById("myNumber").value;
+
+            output.innerText ='Text: '+ textValue + "\n " + 'Number: ' + numberValue;
+        });
+    </script>
+
+</body>
+</html>
